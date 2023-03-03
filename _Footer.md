@@ -1,0 +1,1 @@
+este es el footer de la wiki, pero no entiendo muy buen cual es la idea de este footer.
